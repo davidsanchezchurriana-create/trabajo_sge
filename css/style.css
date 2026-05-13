@@ -1,0 +1,246 @@
+/* Reseteo CSS */
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    vertical-align: top;
+}
+
+/* BODY */
+body {
+    font-family: 'Trebuchet MS', Georgia, serif;
+    background-color: #eef2f7;
+    color: #1a1a1a;
+}
+
+/* HEADER */
+header {
+    background-color: #1e2d40;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* NAV */
+nav {
+    background-color: #2e86c1;
+}
+
+/* Boton Menu Hamburguesa --Media Query-- */
+.hamburger {
+    display: none;
+    background-color: #2e86c1;
+    color: white;
+    border: none;
+    font-size: 1.3rem;
+    padding: 10px 16px;
+    width: 100%;
+    text-align: left;
+}
+
+/* Menu */
+nav .menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+}
+
+nav .menu li {
+    list-style: none;
+}
+
+nav .menu li a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 18px;
+    font-size: 0.9rem;
+    transition: background-color 0.5s;
+}
+
+nav .menu li:hover a {
+    background-color: #03416b;
+}
+
+/* MAIN */
+main {
+    width: 75%;
+    margin: 0% auto;
+    padding: 30px 0px;
+}
+
+/* Secciones MAIN */
+
+main section {
+    background-color: white;
+    border: 1px solid #c0d4e8;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 2px 2px 8px #c0d4e8;
+    transition: box-shadow 0.5s;
+    text-align: center;
+}
+
+main section:hover {
+    box-shadow: 4px 4px 16px #0077cc;
+}
+
+main section h2 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #1a3a5c;
+    margin-bottom: 12px;
+}
+
+main section h2:first-child {
+    text-decoration: underline;
+}
+
+main section h3 {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #0077cc;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+main section p {
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+main section ul {
+    padding-left: 20px;
+}
+
+main section ul li {
+    line-height: 1.7;
+    margin-bottom: 6px;
+    text-align: left;
+}
+
+main section a {
+    color: #0077cc;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.5s;
+}
+
+main section a:hover {
+    color: #1a3a5c;
+}
+
+/* Tarjetas Tipos SGE */
+.tipos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 16px;
+}
+
+.tipo-card {
+    background-color: #f0f4f8;
+    border: 1px solid #c0d4e8;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 6px;
+    text-align: center;
+    box-shadow: 2px 2px 6px #c0d4e8;
+    transition: box-shadow 0.5s;
+}
+
+.tipo-card:hover {
+    box-shadow: 4px 4px 14px #0077cc;
+}
+
+.tipo-card img {
+    width: 60%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.tipo-card h3 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #1a3a5c;
+    margin-bottom: 6px;
+}
+
+.tipo-card p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.tipo-card span {
+    font-style: italic;
+    color: #0077cc;
+}
+
+/* Video */
+video {
+    width: 75%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+/* footer */
+footer {
+    background-color: #1e2d40;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.9rem;
+    font-family: 'Trebuchet MS', Georgia, serif;
+    letter-spacing: 1px;
+}
+
+/* Media Query - Movil */
+@media screen and (max-width: 768px) {
+
+    /* Mostrar boton hamburguesa */
+    .hamburger {
+        display: inline-block;
+    }
+
+    /* Oculta menu */
+    nav .menu:not(.show) {
+        display: none;
+    }
+
+    /* Menu en columna en movil */
+    nav .menu {
+        flex-direction: column;
+    }
+
+    nav .menu li a {
+        display: inline-block;
+        width: 100%;
+        padding: 12px 18px;
+        border-top: 1px solid white;
+    }
+
+    main {
+        width: 100%;
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 1.1rem;
+    }
+
+    .tipos-grid {
+        grid-template-columns: 1fr;
+    }
+}

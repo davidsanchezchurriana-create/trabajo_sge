@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instalación Odoo | Trabajo SGE</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Trabajo Lenguaje de marcas: Instalación y Uso de un SGE</h1>
+    </header>
+    <nav>
+        <button class="hamburger" onclick="muestraMenu()">&#9776; Menu</button>
+        <ul class="menu">
+            <li><a href="../main.html">¿Que es un Sistema de Gestion Empresarial?</a></li>
+            <li><a href="./instalacion.html">Instalacion Servidor Odoo (Windows)</a></li>
+            <li><a href="./administracion.html">Administracion de Odoo y permisos de los usuarios</a></li>
+            <li><a href="./informe_ventas.html">Elaborar informes de facturas y exportarlas + Muestra de los permisos de
+                    los usuarios</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Instalacion Servidor Odoo (Windows)</h2>
+            <h3>Siga el tutorial de abajo:</h3>
+            <video src="../video/odoo_instalacion.mp4" controls></video>
+            <h3><a href="https://www.odoo.com/page/download">Enlace descarga Odoo</a></h3>
+        </section>
+    </main>
+    <footer>Hecho por Emilio David Sánchez Ortiz.</footer>
+    <script>
+        function muestraMenu() {
+            let menu = document.querySelector(".menu");
+            menu.classList.toggle("show");
+        }
+    </script>
+</body>
+</html>

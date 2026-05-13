@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué es un SGE? | Trabajo SGE</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Trabajo Lenguaje de marcas: Instalación y Uso de un SGE</h1>
+    </header>
+    <nav>
+        <button class="hamburger" onclick="muestraMenu()">&#9776; Menu</button>
+        <ul class="menu">
+            <li><a href="./main.html">¿Que es un Sistema de Gestion Empresarial?</a></li>
+            <li><a href="./html/instalacion.html">Instalacion Servidor Odoo (Windows)</a></li>
+            <li><a href="./html/administracion.html">Administracion de Odoo y permisos de los usuarios</a></li>
+            <li><a href="./html/informe_ventas.html">Elaborar informes de facturas y exportarlas + Muestra de los
+                    permisos de los usuarios</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h3>¿Que es un Sistema de Gestion Empresarial?</h3>
+            <p>Es un software que integra y automatiza los procesos clave de una empresa en una plataforma (permitiendo
+                gestionar, controlar y analizar toda la información del negocio en tiempo real).</p>
+        </section>
+        <section>
+            <h3>Características:</h3>
+            <ul>
+                <li>Centralizado: toda la información está en el servidor o que es lo mismo, en una base de datos</li>
+                <li>Permite obtener informes precisos en tiempo real, permitiendo tomar decisiones</li>
+                <li>Reduce costes, al solo tener un sistema que centraliza todo</li>
+                <li>Permite que entren varios empleados a la vez (con roles y permisos)</li>
+            </ul>
+        </section>
+        <section>
+            <h3>Para elegir uno se tiene que tener en cuenta:</h3>
+            <ul>
+                <li>Tenga buen soporte técnico y que tenga actualizaciones frecuentes</li>
+                <li>Que realice informes de manera correcta y segura</li>
+                <li>Mantenga toda la información de la empresa de forma segura (mediante cortafuegos, contraseñas
+                    seguras,
+                    cifrados, permisos a los usuarios,...)</li>
+                <li>Que se escale y se adapte a las necesidades de la empresa.</li>
+            </ul>
+        </section>
+        <section>
+            <h3>Tipos de SGE:</h3>
+            <div class="tipos-grid">
+                <div class="tipo-card">
+                    <img src="./img/erp.png" alt="ERP">
+                    <h3>ERP</h3>
+                    <p><span>Enterprise Resource Planning</span></p>
+                    <p>Integra todos los departamentos de la empresa.</p>
+                    <p>Ej. Odoo, SAP, ERPNext</p>
+                </div>
+                <div class="tipo-card">
+                    <img src="./img/crm.png" alt="CRM">
+                    <h3>CRM</h3>
+                    <p><span>Customer Relationship Management</span></p>
+                    <p>Gestiona clientes y relaciones comerciales.</p>
+                    <p>Ej. HubSpot, Salesforce, Zoho CRM</p>
+                </div>
+                <div class="tipo-card">
+                    <img src="./img/scm.png" alt="SCM">
+                    <h3>SCM</h3>
+                    <p><span>Supply Chain Management</span></p>
+                    <p>Gestiona la cadena de suministro y logística.</p>
+                    <p>Ej. SAP SCM, Oracle SCM</p>
+                </div>
+                <div class="tipo-card">
+                    <img src="./img/bi.png" alt="BI">
+                    <h3>BI</h3>
+                    <p><span>Business Intelligence</span></p>
+                    <p>Analiza datos y apoya la toma de decisiones mediante informes y gráficos.</p>
+                    <p>Ej. Power BI, Tableau, Metabase</p>
+                </div>
+                <div class="tipo-card">
+                    <img src="./img/hrm.png" alt="HRM">
+                    <h3>HRM</h3>
+                    <p><span>Human Resource Management</span></p>
+                    <p>Gestión de personal, nóminas y formación.</p>
+                    <p>Ej. Factorial, Personio, Sage RRHH</p>
+                </div>
+                <div class="tipo-card">
+                    <img src="./img/ecm.png" alt="ECM">
+                    <h3>ECM</h3>
+                    <p><span>Enterprise Content Management</span></p>
+                    <p>Gestión documental y flujos de trabajo.</p>
+                    <p>Ej. Alfresco, SharePoint</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>Hecho por Emilio David Sánchez Ortiz.</footer>
+    <script>
+        function muestraMenu() {
+            let menu = document.querySelector(".menu");
+            menu.classList.toggle("show");
+        }
+    </script>
+</body>
+
+</html>
